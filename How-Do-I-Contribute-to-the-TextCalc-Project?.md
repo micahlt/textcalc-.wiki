@@ -1,0 +1,1 @@
+**Answer:** @micahlt is always looking for developers to assist him with the project.  You can contact him through email at micahincorporated@gmail.com- and the only requirements?  Basic experience with HTML and Ruby.  Want to fiddle around with the code?  Just clone the repo.
