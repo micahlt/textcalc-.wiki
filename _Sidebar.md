@@ -1,1 +1,2 @@
-**_TextCalc Wiki_** 
+**_TextCalc Wiki_**
+Useful information for the TextCalc Project
