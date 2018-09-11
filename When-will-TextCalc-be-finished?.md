@@ -1,1 +1,1 @@
-**Answer: ** TextCalc is an open-source project that will keep receiving updates unless it becomes a _dead repo_, which is a repository that no longer receives 
+**Answer: ** TextCalc is an open-source project that will keep receiving updates unless it becomes a _dead repo_, which is a repository that no longer receives commits.  The first beta version will be released around January 2019.
