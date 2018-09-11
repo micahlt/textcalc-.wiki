@@ -1,0 +1,1 @@
+(CC) 2018 The TextCalc Project.
