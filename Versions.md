@@ -24,4 +24,4 @@ Current release with support for all four basic operators.
 
 **0.7: Muffled Peppery Engineer**
 
-Coming soon.
+Glitchy but with exponent support, as well as the four major operators.
