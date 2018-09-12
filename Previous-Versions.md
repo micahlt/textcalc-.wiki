@@ -10,6 +10,6 @@ Smooth but only addition.
 
 Smooth with subtraction and addition.
 
-**0.4:** Serious Definite Buckets**
+**0.4: Serious Definite Buckets**
 
 Coming soon.
