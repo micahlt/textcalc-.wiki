@@ -1,0 +1,1 @@
+We reccomend that you run this code offline or on Repl.it, a free online coding platform.  To run the calculator on Repl.it, first navigate to the website.  Next, choose Ruby as your language.  Download the main.rb file from the textcalc- GitHub repo.  Upload it to Repl.it, and you're done.  Select the green run button to activate the code.
