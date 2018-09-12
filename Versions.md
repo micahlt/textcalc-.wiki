@@ -18,6 +18,6 @@ Smooth with multiplication, subtraction, and division.
 
 Great with /again function to repeat the code.
 
-**0.6: SeriousGrownSynergy**
+**0.6: Serious Grown Synergy**
 
 Coming soon.
