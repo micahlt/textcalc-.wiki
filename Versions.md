@@ -17,3 +17,7 @@ Smooth with multiplication, subtraction, and division.
 **0.5: Outlying Brave Control**
 
 Great with /again function to repeat the code.
+
+**0.6: SeriousGrownSynergy**
+
+Coming soon.
