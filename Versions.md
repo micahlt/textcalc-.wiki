@@ -20,4 +20,4 @@ Great with /again function to repeat the code.
 
 **0.6: Serious Grown Synergy**
 
-Coming soon.
+Current release with support for all four basic operators.
