@@ -28,4 +28,8 @@ Current but with glitchy exponent support, as well as the four major operators.
 
 **0.8: Verifiable Spry Keychain**
 
-Coming soon with conversion features.
+New conversion features.
+
+**0.9: Tart Disastrous Vendor**
+
+Coming soon.
