@@ -24,4 +24,8 @@ Current release with support for all four basic operators.
 
 **0.7: Muffled Peppery Engineer**
 
-Glitchy but with exponent support, as well as the four major operators.
+Current but with glitchy exponent support, as well as the four major operators.
+
+**0.8: Verifiable Spry Keychain**
+
+Coming soon with conversion features.
