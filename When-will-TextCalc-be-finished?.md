@@ -1,1 +1,1 @@
-**Answer: ** TextCalc is an open-source project that will keep receiving updates unless it becomes a _dead repo_, which is a repository that no longer receives commits.  The first complete version (1.0 ELD) is available now.
+**Answer:** TextCalc is an open-source project that will keep receiving updates unless it becomes a _dead repo_, which is a repository that no longer receives commits.  The first complete version (1.0 ELD) is available now.
