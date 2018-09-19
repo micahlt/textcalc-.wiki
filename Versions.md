@@ -32,4 +32,8 @@ New conversion features.
 
 **0.9: Tart Disastrous Vendor**
 
-Coming soon.
+Smooth and fast.
+
+**1.0: Epic Laughing Desktop**
+
+Meet ELD- the fastest, most compatible edition of the calculator yet.
