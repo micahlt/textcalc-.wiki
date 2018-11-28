@@ -38,10 +38,6 @@ Smooth and fast.
 
 Meet ELD- the fastest, most compatible edition of the calculator yet.
 
-**1.1: Blue Titanium Cobra**
+**2.0: Blue Titanium Cobra**
 
 Coming soon- the first revision of ELD
-
-**U 2.0: Expelling Slippery Palm**
-
-An unofficial developer’s build of the calculator.  
